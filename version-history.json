@@ -1,6 +1,13 @@
 {
     "entries": [
         {
+            "version": "0.15.0",
+            "date": "2026-12-20",
+            "title": "Valle Brote 0.15.0",
+            "notes": "Valle Brote 0.15.0 — El legado de las raíces\n\n• Descubre diez capítulos que comienzan con la carta del abuelo y terminan con la fiesta del agua.\n• Pulsa F2 para consultar el Diario y Y para examinar las pistas cuando estés cerca.\n• Si ya tienes una partida, abre el Diario con F2 y guarda la carta. Tus cosechas y las entregas a Alma cuentan para la historia.\n• Recupera el mercado, resuelve el acertijo de la cantera y decide cómo repartir el agua.\n• Elige entre el huerto, el molino y el canal compartido. Después de la última carta, puedes seguir jugando.",
+            "status": "En revisión local"
+        },
+        {
             "version": "0.14.1",
             "date": "2026-11-17",
             "title": "Valle Brote 0.14.1",
