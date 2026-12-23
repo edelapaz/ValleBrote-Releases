@@ -4,7 +4,14 @@ Cada entrega conserva su fecha y novedades para seguir el progreso del proyecto.
 
 [Ver la versiÃ³n mÃ¡s reciente](https://github.com/edelapaz/ValleBrote-Releases/releases/latest)
 
-## v0.15.0 Â· 20/12/2026 Â· En revisión local
+## v0.15.1 Â· 23/12/2026 Â· En revisión local
+
+Valle Brote 0.15.1 - Riego y creación de personaje
+
+• La lluvia ligera, la lluvia y las tormentas riegan las parcelas al instante. Al despejarse, los cultivos vuelven a consumir agua.
+• El campo de nombre tiene más contraste, una indicación para escribir y un contador de caracteres.
+
+## v0.15.0 Â· 20/12/2026 Â· Publicada
 
 Valle Brote 0.15.0 — El legado de las raíces
 
